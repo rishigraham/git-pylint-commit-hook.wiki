@@ -15,6 +15,8 @@
 | Sofia    | RM | B  | G  |    |
 | Doren    | B  | CM | CM |    |
 
+***
+
 | Position      |    Q1    |    Q2    |    Q3    |    Q4    |
 |---------------|----------|----------|----------|----------|
 | Goalie        | Kaikora  | Kaikora  | Sofia    | Sofia    |
